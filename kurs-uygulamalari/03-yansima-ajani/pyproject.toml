@@ -1,0 +1,19 @@
+[project]
+name = "langgraph-course-reflection-agent"
+version = "0.1.0"
+description = "LangGraph ile öz değerlendirme ve tweet iyileştirme zincirleri"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "grandalf>=0.8",
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.12.0",
+    "isort>=9.0.2",
+]
