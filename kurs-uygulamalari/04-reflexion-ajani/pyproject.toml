@@ -1,0 +1,13 @@
+[project]
+name = "reflexion-agent"
+version = "0.1.0"
+description = "LangGraph ile Reflexion ajanı: yanıt, eleştiri, web araması ve revizyon döngüsü"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.5",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+]
