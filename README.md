@@ -10,6 +10,7 @@ LangGraph öğrenirken derslerle birlikte yaptığım uygulamalar. Her klasör, 
 | 02 | [İade onayı](kurs-uygulamalari/02-iade-onayi) | İnsan onayı, SQLite ile durum kaydı ve kaldığı yerden devam etme |
 | 03 | [Yansıma ajanı](kurs-uygulamalari/03-yansima-ajani) | Üretim + eleştiri düğümleri, koşullu kenar ve döngü |
 | 04 | [Reflexion ajanı](kurs-uygulamalari/04-reflexion-ajani) | Yapılandırılmış çıktı, Tavily web araması, kaynaklı revizyon döngüsü |
+| 05 | [İnsan döngüsü ve kalıcılık](kurs-uygulamalari/05-insan-dongude-kalicilik) | `interrupt` ile insan girdisi, `Command` ile devam ve InMemory/SQLite checkpoint |
 
 Dersler sırayla ilerliyor: 01'de araç döngüsü, 02'de kesintiye uğrayabilen grafik, 03'te kendini eleştiren grafik, 04'te eleştiriye araştırma ekleyen grafik.
 
