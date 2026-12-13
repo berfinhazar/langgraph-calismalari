@@ -12,8 +12,6 @@ LangGraph öğrenirken derslerle birlikte yaptığım uygulamalar. Her klasör, 
 | 04 | [Reflexion ajanı](kurs-uygulamalari/04-reflexion-ajani) | Yapılandırılmış çıktı, Tavily web araması, kaynaklı revizyon döngüsü |
 | 05 | [İnsan döngüsü ve kalıcılık](kurs-uygulamalari/05-insan-dongude-kalicilik) | `interrupt` ile insan girdisi, `Command` ile devam ve InMemory/SQLite checkpoint |
 
-Dersler sırayla ilerliyor: 01'de araç döngüsü, 02'de kesintiye uğrayabilen grafik, 03'te kendini eleştiren grafik, 04'te eleştiriye araştırma ekleyen grafik.
-
 ## Uygulama projeleri
 
 Derslerdeki kavramları bir araya getiren daha kapsamlı çalışmalar için ayrılan klasör.
@@ -30,7 +28,7 @@ uv sync
 uv run main.py
 ```
 
-Dersin klasöründeki `.env` dosyasına kendi API anahtarını gir (çoğu ders `OPENAI_API_KEY` ister, 04 ayrıca `TAVILY_API_KEY` ister). Ayrıntılar için ilgili dersin README dosyasına bak.
+Dersin klasöründeki `.env` dosyasına kendi API anahtarını gir (çoğu ders `OPENAI_API_KEY` ister, 04 ayrıca `TAVILY_API_KEY` ister).
 
 ## Notlar
 
