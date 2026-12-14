@@ -82,7 +82,6 @@ Testleri çalıştırmak için:
 ```bash
 uv run pytest . -s -v
 ```
-
 ## Dosyalar
 
 | Dosya | Görevi |
