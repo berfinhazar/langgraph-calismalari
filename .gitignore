@@ -7,3 +7,7 @@ __pycache__/
 ._*
 graph.png
 checkpoints.db*
+.chroma/
+.langgraph_api/
+*.sqlite
+*.sqlite3
