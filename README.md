@@ -13,6 +13,7 @@ LangGraph öğrenirken derslerle birlikte yaptığım uygulamalar. Her klasör, 
 | 05 | [İnsan döngüsü ve kalıcılık](kurs-uygulamalari/05-insan-dongude-kalicilik) | `interrupt` ile insan girdisi, `Command` ile devam ve InMemory/SQLite checkpoint |
 | 06 | [Agentic RAG](kurs-uygulamalari/06-agentic-rag) | Belge değerlendirme, web araması ve yanıtı kendi kendine denetleyen RAG grafiği |
 | 07 | [ReAct ajanı](kurs-uygulamalari/07-react-agent) | Modelin araç seçtiği, sonucu işlediği ve gerekirse döngüyü sürdürdüğü ajan |
+| 08 | [Eşzamanlı yürütme](kurs-uygulamalari/08-eszamanli-yurutme) | Paralel düğümler, kolları birleştirme ve koşullu dallanma |
 
 İlk dersler temel araç ve durum akışlarını kurar. 06'da RAG grafiği belgeleri değerlendirip gerektiğinde web aramasına yönelir; 07'de ReAct ajanı araç çağrılarını LangGraph döngüsünde yürütür.
 
