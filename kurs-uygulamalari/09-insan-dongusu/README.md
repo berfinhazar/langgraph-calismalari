@@ -69,7 +69,8 @@ uv run inspect_checkpoints.py 777
 
 ## Kaynak
 
-Eden Marco’nun [LangGraph kursundaki human-in-the-loop projesi](https://github.com/emarco177/langgraph-course/tree/project/human-in-the-loop).
+
+Eden Marco’nun Udemy’deki [LangGraph: Develop LLM powered AI agents with LangGraph](https://www.udemy.com/course/langgraph/) kursunun **Human-in-the-Loop** ve kalıcılık bölümü.
 
 ## exFAT disk notu
 
