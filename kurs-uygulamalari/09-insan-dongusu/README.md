@@ -24,7 +24,7 @@ graph LR
 
 ## Checkpoint ve thread kimliği
 
-`thread_id`, bir grafik çalıştırmasını tanımlayan kimliktir. Bu örnekte `777` kullanılır. Checkpoint’ler `checkpoints.sqlite` dosyasında tutulur; böylece çalıştırma sırasında kaydedilen durumlar incelenebilir.
+`thread_id`, aynı akışa ait durum kayıtlarını bir arada tutar. Bu örnekte hem ilk çağrıda hem de kullanıcı yanıtıyla devam ederken `777` kullanılır. Böylece LangGraph, `checkpoints.sqlite` dosyasında bekleyen adımı bulabilir.
 
 `inspect_checkpoints.py`, seçilen thread kimliğine ait checkpoint kayıtlarını listeler. Komuta kimlik verilmezse `777` kullanılır.
 
@@ -48,7 +48,15 @@ Grafiği başlatmak için:
 uv run main.py
 ```
 
-Program geri bildirim istediğinde `approve` yazarak `step_3` adımına ilerle. Başka bir yanıt vererek grafiği sonlandırabilirsin.
+Terminalde `Please provide feedback:` sorusunu gördüğünde `approve` yazıp Enter’a bas. Akış `step_3` düğümüne geçtiğinde ekranda `---Step 3---` satırını görürsün.
+
+Diğer yolu denemek için programı yeniden çalıştırıp `reject` yaz. Bu kez grafik `step_3` adımını atlar ve durum geçmişini gösterir. Kod yalnızca tam olarak `approve` yanıtını kabul eder. `Approve` yazmak veya yanıtı boş bırakmak da akışı sonlandırır.
+
+### Neden `---human_feedback---` iki kez görünüyor?
+
+İlk çağrıda düğüm bu satırı yazdırır ve `interrupt(...)` ile durur. Program `Command(resume=user_input)` gönderdiğinde LangGraph aynı düğümü baştan çalıştırır. Bu yüzden satır tekrar görünür. Bu kez `interrupt(...)` girilen yanıtı döndürür ve program yeniden soru sormadan ilerler.
+
+### Kayıtları inceleme
 
 `777` thread’inin checkpoint kayıtlarını incelemek için:
 
